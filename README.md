@@ -12,3 +12,6 @@ Proiect universitar (Anul IV) - Surse de Alimentare: Proiectarea, dimensionarea 
   * Stabilizator liniar cu componente discrete, alimentat la 12.5 V cu riplu de 0.63 V, care furnizează 12 V la 100 mA.
 * **`/Tema_04_Stabilizator_Liniar_IC`**
   * Stabilizator liniar cu circuite integrate (LM7805 și LM317), alimentat la 12.5 V cu riplu de 0.63 V, care furnizează 5 V la 200 mA.
+* **`/Tema_05_Convertor_Buck`**
+  * Convertor CC-CC coborâtor (buck) la 100 kHz, alimentat la 12.5 V cu riplu de 0.63 V, care furnizează 3.3 V la 1 A pe o sarcină de curent constant.
+  * PMOS NDT2955 (simulat cu FDS4953), diodă Schottky RBR2MM60A, bobină de 47 µH și doi condensatori de 47 µF în paralel. În simulare ondulația la ieșire este de aproximativ 17 mV vârf la vârf, iar randamentul estimat este de aproximativ 87.5%.
